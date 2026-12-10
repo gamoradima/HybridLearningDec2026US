@@ -1,0 +1,10 @@
+*
+!UsrYachtManagement/
+!UsrYachtManagement/**
+!.gitignore
+
+.vs
+Release
+Debug
+obj
+[Bb]in

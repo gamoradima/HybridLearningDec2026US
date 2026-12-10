@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/UsrYachtManagement/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/UsrYachtManagement/Data/**" />
+		<Compile Remove="$(PkgPath)/UsrYachtManagement/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/UsrYachtManagement/Schemas\**" />
+		<Compile Remove="$(PkgPath)/UsrYachtManagement/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrYachtManagement/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrYachtManagement/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrYachtManagement/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrYachtManagement/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrYachtManagement/Resources/**" />
+		<None Remove="$(PkgPath)/UsrYachtManagement/Assemblies/**" />
+		<None Remove="$(PkgPath)/UsrYachtManagement/Data/**" />
+		<None Remove="$(PkgPath)/UsrYachtManagement/SqlScripts/**" />
+		<None Remove="$(PkgPath)/UsrYachtManagement/Schemas/**" />
+		<None Remove="$(PkgPath)/UsrYachtManagement/Resources/**" />
+  </ItemGroup>
+</Project>

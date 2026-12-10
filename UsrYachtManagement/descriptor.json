@@ -1,0 +1,18 @@
+﻿{
+  "Descriptor": {
+    "UId": "01a880b4-f7a7-4bcb-90c2-c452aac9707d",
+    "Name": "UsrYachtManagement",
+    "Type": 1,
+    "ModifiedOnUtc": "\/Date(1796917988000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrYachtManagement.csproj",
+    "DependsOn": [
+      {
+        "UId": "012e2e14-082b-ac2b-da5a-2fc87bad41d4",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCore",
+        "Type": 1
+      }
+    ]
+  }
+}
