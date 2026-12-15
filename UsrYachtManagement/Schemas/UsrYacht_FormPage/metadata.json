@@ -8,6 +8,20 @@
   "A4": "7f402ee8-a2ba-4e15-a8c4-bee11ade203f",
   "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18"
 }
++ MetaData.Schema.B2 {
+  "UId": "0114d143-71be-2878-0e4a-9ae4c72eb91c",
+  "A2": "addRecord_rhjg3il_caption",
+  "A3": "7f402ee8-a2ba-4e15-a8c4-bee11ade203f",
+  "A4": "7f402ee8-a2ba-4e15-a8c4-bee11ade203f",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18"
+}
++ MetaData.Schema.B2 {
+  "UId": "ba2e5e6f-d39e-0734-b423-31b59c6710f5",
+  "A2": "addRecord_h9myt6t_caption",
+  "A3": "7f402ee8-a2ba-4e15-a8c4-bee11ade203f",
+  "A4": "7f402ee8-a2ba-4e15-a8c4-bee11ade203f",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "7f402ee8-a2ba-4e15-a8c4-bee11ade203f"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "7f402ee8-a2ba-4e15-a8c4-bee11ade203f"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "7f402ee8-a2ba-4e15-a8c4-bee11ade203f"
@@ -23,6 +37,8 @@
 = MetaData.Schema.B2.["bdd7993a-a255-b4d6-62d6-fe0785da6821"].A4 "7f402ee8-a2ba-4e15-a8c4-bee11ade203f"
 ~ MetaData.Schema.B2 [
   "b3f72980-dbc6-26b9-0e81-b96eb0c12a5a",
+  "0114d143-71be-2878-0e4a-9ae4c72eb91c",
+  "ba2e5e6f-d39e-0734-b423-31b59c6710f5",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",

@@ -33,7 +33,11 @@
   "A3": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
   "A4": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
   "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18",
-  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6",
+  "E12": {
+    "FB1": 1,
+    "FB2": "500"
+  }
 }
 + MetaData.Schema.D2 {
   "UId": "fac0cb93-d467-af0b-8c5d-6f048bfd81a2",
@@ -45,8 +49,62 @@
   "S4": "b4935a70-8262-4a30-aff9-273e0a8c4537",
   "E6": true,
   "E20": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "cdb0634d-6117-43dc-8b98-93c1f5bf5d21"
+  },
   "E17": "UsrDriveTypeId",
   "E18": "UsrDriveTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "935a3b39-6f25-32f2-bd30-7066f18a7208",
+  "A2": "UsrStatus",
+  "A3": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A4": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "a23b0386-b3f1-43f6-8c5c-1b3d20ec19d4",
+  "E6": true,
+  "E20": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "812cf09a-7145-459a-92f3-69436a9ee0fa"
+  },
+  "E17": "UsrStatusId",
+  "E18": "UsrStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "314e71a9-c0de-fc30-d534-43333cf7cdd7",
+  "A2": "UsrComment",
+  "A3": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A4": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E25": true
+}
++ MetaData.Schema.D2 {
+  "UId": "0c8d5351-433c-cb2e-ff43-a06cf4f9ff1c",
+  "A2": "UsrManager",
+  "A3": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A4": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E12": {
+    "FB1": 3,
+    "FB2": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+  },
+  "E17": "UsrManagerId",
+  "E18": "UsrManagerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "8ff90d37-d2d1-6096-51ee-ef1c3b04b6ad",
+  "A2": "UsrPassengersCount",
+  "A3": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A4": "ac85177d-6f52-4c7b-9ed6-ace1b11c1a80",
+  "A5": "f1c1fa0b-384b-4729-931a-2a54f83ded18",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
 }
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
@@ -57,7 +115,11 @@
   "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
   "fd107017-5958-4ceb-a020-31dd4426e5fa",
   "2de369a7-3e3e-5f56-1589-16acac818a80",
-  "fac0cb93-d467-af0b-8c5d-6f048bfd81a2"
+  "fac0cb93-d467-af0b-8c5d-6f048bfd81a2",
+  "935a3b39-6f25-32f2-bd30-7066f18a7208",
+  "314e71a9-c0de-fc30-d534-43333cf7cdd7",
+  "0c8d5351-433c-cb2e-ff43-a06cf4f9ff1c",
+  "8ff90d37-d2d1-6096-51ee-ef1c3b04b6ad"
 ]
 = MetaData.Schema.D20.A2 "UsrYachtEvents"
 + MetaData.Schema.D20.FA1 false

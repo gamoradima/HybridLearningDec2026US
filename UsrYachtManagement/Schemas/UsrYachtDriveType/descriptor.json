@@ -2,12 +2,13 @@
   "Descriptor": {
     "UId": "b4935a70-8262-4a30-aff9-273e0a8c4537",
     "Name": "UsrYachtDriveType",
-    "ModifiedOnUtc": "\/Date(1797350064000)\/",
+    "ModifiedOnUtc": "\/Date(1797350065000)\/",
     "Parent": {
       "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
       "Name": "BaseLookup"
     },
     "ManagerName": "EntitySchemaManager",
-    "Caption": "Yacht drive type"
+    "Caption": "Yacht drive type",
+    "DependsOn": []
   }
 }
